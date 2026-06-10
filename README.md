@@ -1,6 +1,6 @@
 ## Carlos Henrique Lemos
 
-WSO2 Architect | Java · GoLang · Python
+WSO2 Architect | Java · Python
 
 Especialista em customizações WSO2 Identity Server, API Manager 
 e Enterprise Integration. Atuando há 6+ anos em projetos de 
@@ -9,7 +9,7 @@ governo e enterprise no Brasil.
 **Stack principal:**
 - WSO2 (Identity Server, API Manager, Enterprise/Micro/Streaming Integrator)
 - Java · Spring Boot
-- GoLang · Python
+- Python · FastApi
 - Docker · Kubernetes · Azure AKS
 
 📧 chenriquelemos@gmail.com
