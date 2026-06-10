@@ -1,16 +1,16 @@
-## Hi there 👋
+## Carlos Henrique Lemos
 
-<!--
-**carloshlemos/carloshlemos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WSO2 Architect | Java · GoLang · Python
 
-Here are some ideas to get you started:
+Especialista em customizações WSO2 Identity Server, API Manager 
+e Enterprise Integration. Atuando há 6+ anos em projetos de 
+governo e enterprise no Brasil.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack principal:**
+- WSO2 (Identity Server, API Manager, Enterprise/Micro/Streaming Integrator)
+- Java · Spring Boot
+- GoLang · Python
+- Docker · Kubernetes · Azure AKS
+
+📧 chenriquelemos@gmail.com
+💼 linkedin.com/in/carloshenrique-lemos-0b668343
